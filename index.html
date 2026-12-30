@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MrFortune Internet Services and Multimedia — practical digital, business and document services in Zebediela, Limpopo.">
+  <meta name="theme-color" content="#102b50">
+  <title>MrFortune | Internet Services & Multimedia</title>
+  <style>
+    :root{--navy:#102b50;--blue:#1769aa;--gold:#e5b642;--ink:#172538;--muted:#64748b;--pale:#f3f7fb;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+    a{color:inherit;text-decoration:none}.container{width:min(1100px,92%);margin:auto}
+    header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:10;box-shadow:0 3px 15px #07172b33}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:72px}
+    .brand{font-size:1.3rem;font-weight:800;letter-spacing:.3px}.brand span{color:var(--gold)}
+    nav{display:flex;gap:22px;align-items:center;font-size:.94rem}nav a:hover{color:var(--gold)}
+    .menu{display:none;background:none;border:1px solid #ffffff66;color:#fff;border-radius:8px;padding:8px 11px;font-size:1.1rem}
+    .hero{background:linear-gradient(120deg,#102b50 0%,#145b94 68%,#1d78ad 100%);color:#fff;padding:82px 0 88px;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:40px}
+    .eyebrow{color:var(--gold);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:.78rem}
+    h1{font-size:clamp(2.3rem,5vw,4.2rem);line-height:1.08;margin:14px 0 18px;max-width:720px}
+    .hero p{font-size:1.12rem;color:#e1edf7;max-width:600px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .btn{display:inline-block;padding:12px 19px;border-radius:8px;font-weight:700;background:var(--gold);color:#172538}
+    .btn.secondary{border:1px solid #ffffff99;color:#fff;background:transparent}
+    .hero-card{background:#ffffff12;border:1px solid #ffffff33;border-radius:20px;padding:28px;backdrop-filter:blur(5px)}
+    .hero-card .big{font-size:3rem;margin-bottom:4px}.hero-card h3{margin:5px 0 8px}.hero-card p{font-size:.96rem;margin:0}
+    section{padding:70px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 36px}
+    .section-head h2{font-size:2rem;margin:7px 0}.section-head p{color:var(--muted);margin:0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{border:1px solid #e2eaf2;border-radius:14px;padding:23px;background:#fff;box-shadow:0 8px 25px #102b5009}
+    .card .icon{width:44px;height:44px;border-radius:12px;background:#eaf3fb;color:var(--blue);display:grid;place-items:center;font-size:1.35rem}
+    .card h3{margin:14px 0 7px;font-size:1.08rem}.card p{margin:0;color:var(--muted);font-size:.94rem}
+    .about{background:var(--pale)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}
+    .about h2{font-size:2rem;line-height:1.2}.about p{color:var(--muted)}
+    .checklist{padding:0;list-style:none}.checklist li{margin:10px 0}.checklist li:before{content:"✓";color:#16835d;font-weight:bold;margin-right:10px}
+    .highlight{background:var(--navy);color:#fff;border-radius:18px;padding:30px}.highlight h3{margin-top:0}.highlight p{color:#d8e5f1}
+    .locations{display:grid;grid-template-columns:1fr 1fr;gap:18px}.location{background:var(--pale);border-radius:14px;padding:22px}
+    .contact{background:#102b50;color:#fff}.contact .section-head p{color:#d5e1ed}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+    .contact-panel{background:#ffffff12;border:1px solid #ffffff2b;border-radius:14px;padding:24px}
+    .contact-panel p{color:#e1eaf3}.contact-panel a{color:var(--gold);font-weight:700}
+    footer{background:#091d35;color:#c7d4e1;padding:22px 0;font-size:.9rem}.footer-row{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .note{font-size:.82rem;color:#9fb2c5;margin-top:16px}
+    @media(max-width:760px){.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.hero{padding:60px 0}.hero-card{max-width:440px}nav{display:none;position:absolute;top:72px;left:0;right:0;background:var(--navy);padding:18px 4%;flex-direction:column;align-items:flex-start}nav.open{display:flex}.menu{display:block}}
+    @media(max-width:500px){.cards,.locations{grid-template-columns:1fr}.nav{min-height:66px}.hero{padding:48px 0}.hero-card{padding:22px}section{padding:55px 0}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="brand" href="#home">Mr<span>Fortune</span></a>
+    <button class="menu" id="menuBtn" aria-label="Toggle navigation">☰</button>
+    <nav id="navLinks">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#locations">Locations</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">Your local digital service partner</div>
+        <h1>Making digital services simple and accessible.</h1>
+        <p>Welcome to MrFortune Internet Services and Multimedia. Get practical help with documents, online applications and everyday business services.</p>
+        <div class="actions">
+          <a class="btn" href="#services">Explore our services</a>
+          <a class="btn secondary" href="#contact">Contact MrFortune</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="big">✦</div>
+        <h3>Reliable help. Practical solutions.</h3>
+        <p>From document preparation to online services, we help you take the next step with confidence.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">What we do</div>
+        <h2>Our services</h2>
+        <p>Convenient support for individuals, job seekers, students and small businesses.</p>
+      </div>
+      <div class="cards">
+        <article class="card"><div class="icon">⌨</div><h3>Typing & document services</h3><p>Typing, document preparation, formatting and general computer assistance.</p></article>
+        <article class="card"><div class="icon">▤</div><h3>Copying & printing support</h3><p>Copying, faxing, scanning and help preparing documents for submission.</p></article>
+        <article class="card"><div class="icon">✉</div><h3>Email services</h3><p>Email assistance, sending documents and help with common email tasks.</p></article>
+        <article class="card"><div class="icon">▣</div><h3>Lamination & binding</h3><p>Practical finishing services to help protect and present your documents.</p></article>
+        <article class="card"><div class="icon">◎</div><h3>Online applications</h3><p>Assistance with online applications, portals and general internet access.</p></article>
+        <article class="card"><div class="icon">▦</div><h3>Business & e-services support</h3><p>General assistance with SARS eFiling, company registration information and business-related online processes.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="container about-grid">
+      <div>
+        <div class="eyebrow">About MrFortune</div>
+        <h2>Helping our community connect, create and get things done.</h2>
+        <p>MrFortune Internet Services and Multimedia is a community-focused service business in the Zebediela area. Our aim is to make useful digital and document services easier to access.</p>
+        <ul class="checklist">
+          <li>Friendly, practical assistance</li>
+          <li>Support for everyday digital needs</li>
+          <li>Services for individuals and small businesses</li>
+        </ul>
+      </div>
+      <div class="highlight">
+        <h3>Need help with a digital task?</h3>
+        <p>Get in touch to ask about a service, confirm availability or request a quotation.</p>
+        <a class="btn" href="#contact">Contact us</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="locations">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Find us</div>
+        <h2>Our locations</h2>
+        <p>Serving customers in the Zebediela area of Limpopo.</p>
+      </div>
+      <div class="locations">
+        <div class="location"><h3>Zebediela Plaza</h3><p>Visit us at Zebediela Plaza for enquiries and available services.</p></div>
+        <div class="location"><h3>Makushoaneng</h3><p>Find us next to Stone Breakers, Makushoaneng.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Let's connect</div>
+        <h2>Contact MrFortune</h2>
+        <p>Ask a question or enquire about a service.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-panel">
+          <h3>Email us</h3>
+          <p>For service enquiries, please send us an email.</p>
+          <a href="mailto:mrfortune281@gmail.com">mrfortune281@gmail.com</a>
+          <p class="note">Email is the confirmed contact method currently listed on this website.</p>
+        </div>
+        <div class="contact-panel">
+          <h3>Social media</h3>
+          <p>Connect with MrFortune online.</p>
+          <p>Facebook: <strong>Ngwanayeso Fortune Fortune</strong></p>
+          <p>TikTok: <strong>#Ngwanayeso</strong></p>
+          <p class="note">Social profile links and WhatsApp number can be added once confirmed.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-row">
+    <span>© <span id="year"></span> MrFortune Internet Services and Multimedia</span>
+    <span>Digital services made easier.</span>
+  </div>
+</footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const menuBtn = document.getElementById('menuBtn');
+  const navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', () => navLinks.classList.toggle('open'));
+  navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => navLinks.classList.remove('open')));
+</script>
+</body>
+</html>
